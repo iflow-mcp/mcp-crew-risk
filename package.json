@@ -1,5 +1,5 @@
 {
-  "name": "mcp-crew-risk",
+  "name": "@iflow-mcp/mcp-crew-risk",
   "version": "0.0.1",
   "main": "build/ai.js",
   "module": "./src/ai.ts",
